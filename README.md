@@ -2,9 +2,8 @@
 
 <br>
 
-<samp>hi, i'm kevin 👋</samp>
 
-<samp>making things, or at least trying.</samp>
+<samp>Trying to build stuff.</samp>
 
 <br>
 
